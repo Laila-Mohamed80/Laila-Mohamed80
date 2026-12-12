@@ -1,6 +1,7 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:EC4899,100:2563EB&height=220&section=header&text=Laila%20Mohamed&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20Engineer&descSize=22&descColor=ffffff&descAlignY=58" width="100%"/></div><div align="center">""Typing SVG" (https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Generative+AI+%E2%80%A2+Agentic+AI;Building+practical+AI-powered+applications;Computer+Science+Graduate+%40+Ain+Shams+University)" (https://git.io/typing-svg)
-
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:EC4899,100:2563EB&height=220&section=header&text=Laila%20Mohamed&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20Engineer&descSize=22&descColor=ffffff&descAlignY=58" width="100%"/></div>
+<div align="center">""Typing SVG" (https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Generative+AI+%E2%80%A2+Agentic+AI;Building+practical+AI-powered+applications;Computer+Science+Graduate+%40+Ain+Shams+University)" (https://git.io/typing-svg)
 </div>
+
 ---
 
 🎯 About Me
@@ -88,6 +89,7 @@ My Contribution:
 📊 GitHub Stats
 
 <div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Laila-Mohamed80&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laila-Mohamed80&layout=compact&theme=tokyonight&hide_border=true"/></div>
+
 ---
 
 📫 Connect With Me
