@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG;Building+intelligent+systems+from+data;CS+Graduate+%40+Ain+Shams+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Generative+AI+%E2%80%A2+Agentic+AI;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG;Building+practical+AI-powered+applications;CS+Graduate+%40+Ain+Shams+University)](https://git.io/typing-svg)
 
 </div>
 
@@ -23,11 +23,11 @@
 ⚡  Philosophy:   "Learn deeply, build fearlessly, and turn data into decisions."
 ```
 
-I'm an **Aspiring AI Engineer** with a strong foundation in **Machine Learning, Natural Language Processing, and software development**, currently completing my Bachelor's degree in Computer Science at **Ain Shams University** (Class of 2026).
+I'm an **Aspiring AI Engineer** and a Computer Science graduate with a foundation in **Machine Learning, Natural Language Processing, and software development**.
 
-I'm passionate about turning data into intelligent solutions — from **semantic retrieval and RAG pipelines** to **biometric pattern matching** and **predictive ML models**. My journey is driven by curiosity: understanding how models learn, why features matter, and how to ship AI systems that are both robust and meaningful.
+I'm particularly interested in **Generative AI, Agentic AI, and LLM-powered applications**, with a focus on understanding how AI technologies can be combined to build practical, intelligent solutions.
 
-I'm actively building hands-on expertise through real projects, deepening my technical skills in AI technologies, and looking forward to contributing to AI-driven projects that make a measurable impact.
+My experience includes working on semantic document chunking, pattern-matching algorithms, and predictive ML models through academic and team projects. I'm continuously expanding my knowledge and developing my skills through hands-on learning and practical projects.
 
 ---
 
@@ -141,7 +141,7 @@ I'm actively building hands-on expertise through real projects, deepening my tec
 | | |
 | --- | --- |
 | **Bachelor of Computer Science** | Ain Shams University, Cairo, Egypt · 2022 – 2026 |
-| **Agentic AI Training** | Itida & Sprints · Fundamentals of Agentic AI · 12/2026 |
+| **Agentic AI Training** | ITIDA & Sprints · Fundamentals of Agentic AI · Started December 2026 – Ongoing |
 
 ---
 
