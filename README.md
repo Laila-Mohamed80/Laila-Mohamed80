@@ -18,7 +18,7 @@
 🎯  Focus:        Aspiring AI Engineer — building intelligent systems that solve real-world problems
 🎓  Education:    B.Sc. Computer Science — Ain Shams University (Class of 2026)
 🧠  Core AI:      Machine Learning · NLP · RAG · Deep Learning · Feature Engineering
-🔭  Currently:    Agentic AI Training — Itedia & Sprints
+🔭  Currently:    Agentic AI Training — Itida & Sprints
 💬  Languages:    Arabic (Native) · English (Intermediate)
 📫  Email:        laila.mohamed605003@gmail.com
 ⚡  Philosophy:   "Learn deeply, build fearlessly, and turn data into decisions."
@@ -35,7 +35,7 @@ I'm actively building hands-on expertise through real projects, deepening my tec
 ## 🔭 Currently
 
 - 🚧 Completed my **Graduation Project — Doc2Pod**, a multimodal AI pipeline transforming academic documents into Egyptian-Arabic educational podcasts
-- 🌱 Completing the **Agentic AI Training** at Itedia & Sprints — exploring the fundamentals of autonomous AI agents
+- 🌱 Completing the **Agentic AI Training** at Itida & Sprints — exploring the fundamentals of autonomous AI agents
 - 📚 Deepening my knowledge in **RAG systems, Deep Learning, and NLP**
 - 🎯 Open to **AI / Machine Learning internships and junior roles**
 
