@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG;Building+intelligent+systems+from+data;CS+Undergraduate+%40+Ain+Shams+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=640&height=70&lines=Aspiring+AI+Engineer;Machine+Learning+%E2%80%A2+NLP+%E2%80%A2+RAG;Building+intelligent+systems+from+data;CS+Graduate+%40+Ain+Shams+University)](https://git.io/typing-svg)
 
 </div>
 
@@ -20,7 +20,6 @@
 🧠  Core AI:      Machine Learning · NLP · RAG · Deep Learning · Feature Engineering
 🔭  Currently:    Agentic AI Training — Itida & Sprints
 💬  Languages:    Arabic (Native) · English (Intermediate)
-📫  Email:        laila.mohamed605003@gmail.com
 ⚡  Philosophy:   "Learn deeply, build fearlessly, and turn data into decisions."
 ```
 
@@ -37,7 +36,7 @@ I'm actively building hands-on expertise through real projects, deepening my tec
 - 🚧 Completed my **Graduation Project — Doc2Pod**, a multimodal AI pipeline transforming academic documents into Egyptian-Arabic educational podcasts
 - 🌱 Completing the **Agentic AI Training** at Itida & Sprints — exploring the fundamentals of autonomous AI agents
 - 📚 Deepening my knowledge in **RAG systems, Deep Learning, and NLP**
-- 🎯 Open to **AI / Machine Learning internships and junior roles**
+- 🎯 Open to **AI Engineer internships and junior roles**
 
 ---
 
@@ -142,18 +141,18 @@ I'm actively building hands-on expertise through real projects, deepening my tec
 | | |
 | --- | --- |
 | **Bachelor of Computer Science** | Ain Shams University, Cairo, Egypt · 2022 – 2026 |
-| **Agentic AI Training** | Itedia & Sprints · Fundamentals of Agentic AI · 12/2026 |
+| **Agentic AI Training** | Itida & Sprints · Fundamentals of Agentic AI · 12/2026 |
 
 ---
 
 ## 📫 Connect with Me
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Laila--Mohamed80-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Laila-Mohamed80)
-[![Email](https://img.shields.io/badge/Email-laila.mohamed605003@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laila.mohamed605003@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Laila%20Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laila-mohamed-26638a387/)
-
+  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Laila-Mohamed80)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laila-mohamed-26638a387/)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laila.mohamed605003@gmail.com)
+  
 </div>
 
 <div align="center">
