@@ -17,8 +17,8 @@
 ```text
 🎯  Focus:        Aspiring AI Engineer — building intelligent systems that solve real-world problems
 🎓  Education:    B.Sc. Computer Science — Ain Shams University (Class of 2026)
-🧠  Core AI:      Machine Learning · NLP · RAG · Deep Learning · Feature Engineering
-🔭  Currently:    Agentic AI Training — Itida & Sprints
+🧠  Core AI:      Machine Learning · NLP · RAG · Feature Engineering
+🔭  Currently:    Agentic AI Training — ITIDA & Sprints
 💬  Languages:    Arabic (Native) · English (Intermediate)
 ⚡  Philosophy:   "Learn deeply, build fearlessly, and turn data into decisions."
 ```
@@ -27,15 +27,15 @@ I'm an **Aspiring AI Engineer** and a Computer Science graduate with a foundatio
 
 I'm particularly interested in **Generative AI, Agentic AI, and LLM-powered applications**, with a focus on understanding how AI technologies can be combined to build practical, intelligent solutions.
 
-My experience includes working on semantic document chunking, pattern-matching algorithms, and predictive ML models through academic and team projects. I'm continuously expanding my knowledge and developing my skills through hands-on learning and practical projects.
+My experience includes working on semantic document chunking, pattern-matching algorithms, and predictive ML models through academic and team projects. I'm continuously developing my skills through hands-on learning and practical projects.
 
 ---
 
 ## 🔭 Currently
 
 - 🚧 Completed my **Graduation Project — Doc2Pod**, a multimodal AI pipeline transforming academic documents into Egyptian-Arabic educational podcasts
-- 🌱 Completing the **Agentic AI Training** at Itida & Sprints — exploring the fundamentals of autonomous AI agents
-- 📚 Deepening my knowledge in **RAG systems, Deep Learning, and NLP**
+- 🌱 Participating in the **Agentic AI Training** at ITIDA & Sprints — learning the fundamentals of autonomous AI agents
+- 📚 Exploring practical applications of **Generative AI, LLMs, and RAG**
 - 🎯 Open to **AI Engineer internships and junior roles**
 
 ---
@@ -48,7 +48,7 @@ My experience includes working on semantic document chunking, pattern-matching a
 | **Natural Language Processing** | Semantic document chunking, context preservation, and text segmentation for downstream retrieval and generation |
 | **Retrieval-Augmented Generation (RAG)** | Building context-aware text segments that preserve document structure to support reliable retrieval and high-quality generation |
 | **Deep Learning** | Foundations in neural architectures for classification and predictive modeling |
-| **Pattern-Matching Algorithms** | Implementing algorithms like Dynamic Time Warping (DTW) from scratch, with optimization techniques for real-world biometric applications |
+| **Pattern-Matching Algorithms** | Working with Dynamic Time Warping (DTW) and pruning-based optimization techniques for speaker identification |
 | **Feature Engineering** | Statistical feature selection (ANOVA, Point-biserial), categorical encoding, and dimensionality reasoning |
 
 ---
@@ -85,6 +85,8 @@ My experience includes working on semantic document chunking, pattern-matching a
 ### ⚙️ Tools & Databases
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=flat-square&logo=pycharm&logoColor=black)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
@@ -93,7 +95,7 @@ My experience includes working on semantic document chunking, pattern-matching a
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,cpp,cs,java,dotnet,git,github,visualstudio,pycharm,oracle&theme=dark&perline=10)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,cpp,cs,java,dotnet,git,github,jupyter,visualstudio,pycharm,oracle&theme=dark&perline=10)](https://skillicons.dev)
 
 </div>
 
@@ -103,9 +105,9 @@ My experience includes working on semantic document chunking, pattern-matching a
 
 | Project | Description | Stack | Type | Timeline |
 | --- | --- | --- | --- | --- |
-| 🎙️ **Doc2Pod — Multimodal AI Educational Podcast Generator**<br><sub>Graduation Project · Ain Shams University</sub> | A multimodal AI platform that transforms academic documents into **conversational educational podcasts in Egyptian Arabic**, while preserving technical English terminology.<br><br>• Contributed to **semantic document chunking** that preserves context and document structure for Retrieval-Augmented Generation (RAG)<br>• Designed meaningful, **context-aware text segments** to support downstream retrieval and podcast script generation<br>• Enabled the pipeline to handle complex academic content without losing meaning across languages | VibeVoice · Angular · .NET · RAG | 👥 Team | 09/2025 – 07/2026 |
-| 🔊 **Speaker Identification System**<br><sub>Team Project</sub> | A biometric speaker identification system built using **Dynamic Time Warping (DTW)** implemented from scratch.<br><br>• Implemented the full DTW algorithm in C# with no external dependencies<br>• **Optimized the algorithm with pruning**, reducing computational complexity from **O(N·M) → O(N·W)**<br>• Built complete backend logic for **user enrollment (voice registration) and identification**<br>• Gained hands-on experience in **pattern-matching algorithms** for real-world biometric applications | C# · DTW · Algorithm Optimization | 👥 Team | 04/2025 – 05/2025 |
-| 🧬 **Parkinson's Disease Severity Prediction**<br><sub>Team Project</sub> | An ML project predicting **UPDRS scores** and classifying **Parkinson's disease presence** from clinical features.<br><br>• Built a full ML pipeline — **data preprocessing, feature engineering, categorical encoding**<br>• Applied **statistical feature selection** (ANOVA, Point-biserial) to retain the most informative features<br>• **Optimized multiple models** — Linear / Ridge / Lasso Regression, Random Forest, SVM, Gradient Boosting — via **hyperparameter tuning**<br>• Achieved **93% classification accuracy** | Python · scikit-learn · ML Pipeline | 👥 Team | 04/2025 – 05/2025 |
+| 🎙️ **Doc2Pod — Multimodal AI Educational Podcast Generator**<br><sub>Graduation Project · Ain Shams University</sub> | A multimodal AI platform that transforms academic documents into **conversational educational podcasts in Egyptian Arabic**, while preserving technical English terminology.<br><br>• Independently developed the **semantic chunking component** to organize academic document content into meaningful, context-aware segments for downstream RAG processing.<br><br>• Contributed to the collaborative development of the document-processing and podcast generation pipeline.<br><br>**AI Models:** `Fatma04/Arabic-Podcast-Qwen-16bit` (Script Generation) · `Qwen/Qwen3-VL-4B-Instruct` (Visual Understanding) | VibeVoice · Angular · .NET · RAG · Qwen | 👥 Team | 09/2025 – 07/2026 |
+| 🔊 **Speaker Identification System**<br><sub>Team Project</sub> | A biometric speaker identification system built using **Dynamic Time Warping (DTW)**.<br><br>• Contributed to the **pruning-based DTW implementation** for speaker matching. | C# · DTW · Algorithm Optimization | 👥 Team | 04/2025 – 05/2025 |
+| 🧬 **Parkinson's Disease Severity Prediction**<br><sub>Team Project</sub> | An ML project predicting **UPDRS scores** and classifying **Parkinson's disease presence** from clinical features.<br><br>• Worked on the **regression models** used to predict Parkinson's disease progression through UPDRS score prediction. | Python · scikit-learn · Machine Learning | 👥 Team | 04/2025 – 05/2025 |
 
 ---
 
@@ -127,12 +129,12 @@ My experience includes working on semantic document chunking, pattern-matching a
 
 ---
 
-## 🚀 Currently Exploring
+## 🎯 Areas of Interest
 
-- 🤖 **Agentic AI** — fundamentals of autonomous AI agents and tool use
-- 🧩 **Advanced RAG** — chunking strategies, retrieval optimization, and hybrid search
-- 🧠 **Deep Learning** — neural network architectures for NLP and vision
-- 🛠️ **MLOps fundamentals** — turning notebooks into reproducible pipelines
+- 🤖 **Generative AI** — LLM-powered applications and practical AI solutions
+- 🧩 **Retrieval-Augmented Generation (RAG)** — document chunking and retrieval techniques
+- 🧠 **Natural Language Processing (NLP)**
+- ⚙️ **Agentic AI** — autonomous AI agents and tool use
 
 ---
 
